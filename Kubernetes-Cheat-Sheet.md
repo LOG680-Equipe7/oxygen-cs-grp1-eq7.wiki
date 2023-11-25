@@ -1,17 +1,3 @@
-## 1. Minikube (For local development)
-Minikube runs a single-node Kubernetes cluster inside a virtual machine (VM) on your machine.
-
-### Steps
-```
-# Starts a local kubernetes cluster
-minikube start
-
-# Run the Kubernetes Dashboard on browser
-minikube dashboard
-
-# Run this command for each file. This will push the deployment and service to the cluster.
-kubectl apply -f [file-name.yaml]
-
 ## 2. Kubectl
 
 ### Startup
